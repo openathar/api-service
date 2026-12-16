@@ -27,8 +27,9 @@ public class OpenApiConfig {
             .info(new Info()
                 .title("Athar Public API")
                 .description(
-                    "Free, rate-limited REST API for prayer times, Qibla bearing and Hijri "
-                        + "calendar conversion — part of the Athar platform (Sadaqah Jariyah). "
+                    "Free, rate-limited REST API for prayer times, Ramadan timetables, Qibla bearing, Hijri "
+                        + "calendar conversion and the Qur'an text (Tanzil, verbatim) with QuranEnc.com "
+                        + "translations — part of the Athar platform (Sadaqah Jariyah). "
                         + "No API key, no account, no tracking. Results are deterministic for a "
                         + "given input and cached forever by clients and CDNs "
                         + "(`Cache-Control: public, max-age=31536000, immutable`) — except "

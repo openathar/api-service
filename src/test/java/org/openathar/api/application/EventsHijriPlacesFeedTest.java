@@ -96,7 +96,7 @@ class EventsHijriPlacesFeedTest {
 
     @Test
     void feedIsAValidCalendarWithUtcTimes() {
-        CalendarFeedService feed = new CalendarFeedService(prayer);
+        CalendarFeedService feed = new CalendarFeedService(prayer, new RamadanService(hijri, prayer));
         String ics = feed.prayerTimes(52.52, 13.405, LocalDate.of(2026, 9, 14), 1, "MWL", 2.0, "en", false);
         assertTrue(ics.startsWith("BEGIN:VCALENDAR\r\n"));
         assertTrue(ics.endsWith("END:VCALENDAR\r\n"));

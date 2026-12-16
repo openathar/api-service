@@ -1,6 +1,7 @@
 package org.openathar.api.adapter.web;
 
 import org.openathar.api.adapter.web.dto.ErrorResponse;
+import org.openathar.api.domain.ContentNotFoundException;
 import org.springframework.core.log.LogAccessor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -50,6 +51,11 @@ public class ApiExceptionHandler {
     @ExceptionHandler(HttpMessageNotReadableException.class)
     public ResponseEntity<ErrorResponse> handleUnreadableBody(HttpMessageNotReadableException e) {
         return error(HttpStatus.BAD_REQUEST, "malformed JSON body");
+    }
+
+    @ExceptionHandler(ContentNotFoundException.class)
+    public ResponseEntity<ErrorResponse> handleContentNotFound(ContentNotFoundException e) {
+        return error(HttpStatus.NOT_FOUND, e.getMessage());
     }
 
     @ExceptionHandler(NoResourceFoundException.class)
