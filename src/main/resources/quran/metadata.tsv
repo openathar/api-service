@@ -1,0 +1,770 @@
+# Tanzil Quran Metadata (ver 1.0)
+# Copyright (C) 2008-2009 Tanzil.info
+# License: Creative Commons Attribution 3.0 — https://tanzil.net/docs/quran_metadata
+# Source: https://tanzil.net/res/text/metadata/quran-data.xml — converted by scripts/quran/fetch-quran.mjs, do not edit.
+# sura	index	ayas	start	name	tname	ename	type	order	rukus
+# juz|page	index	sura	aya
+# sajda	index	sura	aya	type
+sura	1	7	0	الفاتحة	Al-Faatiha	The Opening	Meccan	5	1
+sura	2	286	7	البقرة	Al-Baqara	The Cow	Medinan	87	40
+sura	3	200	293	آل عمران	Aal-i-Imraan	The Family of Imraan	Medinan	89	20
+sura	4	176	493	النساء	An-Nisaa	The Women	Medinan	92	24
+sura	5	120	669	المائدة	Al-Maaida	The Table	Medinan	112	16
+sura	6	165	789	الأنعام	Al-An'aam	The Cattle	Meccan	55	20
+sura	7	206	954	الأعراف	Al-A'raaf	The Heights	Meccan	39	24
+sura	8	75	1160	الأنفال	Al-Anfaal	The Spoils of War	Medinan	88	10
+sura	9	129	1235	التوبة	At-Tawba	The Repentance	Medinan	113	16
+sura	10	109	1364	يونس	Yunus	Jonas	Meccan	51	11
+sura	11	123	1473	هود	Hud	Hud	Meccan	52	10
+sura	12	111	1596	يوسف	Yusuf	Joseph	Meccan	53	12
+sura	13	43	1707	الرعد	Ar-Ra'd	The Thunder	Medinan	96	6
+sura	14	52	1750	ابراهيم	Ibrahim	Abraham	Meccan	72	7
+sura	15	99	1802	الحجر	Al-Hijr	The Rock	Meccan	54	6
+sura	16	128	1901	النحل	An-Nahl	The Bee	Meccan	70	16
+sura	17	111	2029	الإسراء	Al-Israa	The Night Journey	Meccan	50	12
+sura	18	110	2140	الكهف	Al-Kahf	The Cave	Meccan	69	12
+sura	19	98	2250	مريم	Maryam	Mary	Meccan	44	6
+sura	20	135	2348	طه	Taa-Haa	Taa-Haa	Meccan	45	8
+sura	21	112	2483	الأنبياء	Al-Anbiyaa	The Prophets	Meccan	73	7
+sura	22	78	2595	الحج	Al-Hajj	The Pilgrimage	Medinan	103	10
+sura	23	118	2673	المؤمنون	Al-Muminoon	The Believers	Meccan	74	6
+sura	24	64	2791	النور	An-Noor	The Light	Medinan	102	9
+sura	25	77	2855	الفرقان	Al-Furqaan	The Criterion	Meccan	42	6
+sura	26	227	2932	الشعراء	Ash-Shu'araa	The Poets	Meccan	47	11
+sura	27	93	3159	النمل	An-Naml	The Ant	Meccan	48	7
+sura	28	88	3252	القصص	Al-Qasas	The Stories	Meccan	49	8
+sura	29	69	3340	العنكبوت	Al-Ankaboot	The Spider	Meccan	85	7
+sura	30	60	3409	الروم	Ar-Room	The Romans	Meccan	84	6
+sura	31	34	3469	لقمان	Luqman	Luqman	Meccan	57	3
+sura	32	30	3503	السجدة	As-Sajda	The Prostration	Meccan	75	3
+sura	33	73	3533	الأحزاب	Al-Ahzaab	The Clans	Medinan	90	9
+sura	34	54	3606	سبإ	Saba	Sheba	Meccan	58	6
+sura	35	45	3660	فاطر	Faatir	The Originator	Meccan	43	5
+sura	36	83	3705	يس	Yaseen	Yaseen	Meccan	41	5
+sura	37	182	3788	الصافات	As-Saaffaat	Those drawn up in Ranks	Meccan	56	5
+sura	38	88	3970	ص	Saad	The letter Saad	Meccan	38	5
+sura	39	75	4058	الزمر	Az-Zumar	The Groups	Meccan	59	8
+sura	40	85	4133	غافر	Al-Ghaafir	The Forgiver	Meccan	60	9
+sura	41	54	4218	فصلت	Fussilat	Explained in detail	Meccan	61	6
+sura	42	53	4272	الشورى	Ash-Shura	Consultation	Meccan	62	5
+sura	43	89	4325	الزخرف	Az-Zukhruf	Ornaments of gold	Meccan	63	7
+sura	44	59	4414	الدخان	Ad-Dukhaan	The Smoke	Meccan	64	3
+sura	45	37	4473	الجاثية	Al-Jaathiya	Crouching	Meccan	65	4
+sura	46	35	4510	الأحقاف	Al-Ahqaf	The Dunes	Meccan	66	4
+sura	47	38	4545	محمد	Muhammad	Muhammad	Medinan	95	4
+sura	48	29	4583	الفتح	Al-Fath	The Victory	Medinan	111	4
+sura	49	18	4612	الحجرات	Al-Hujuraat	The Inner Apartments	Medinan	106	2
+sura	50	45	4630	ق	Qaaf	The letter Qaaf	Meccan	34	3
+sura	51	60	4675	الذاريات	Adh-Dhaariyat	The Winnowing Winds	Meccan	67	3
+sura	52	49	4735	الطور	At-Tur	The Mount	Meccan	76	2
+sura	53	62	4784	النجم	An-Najm	The Star	Meccan	23	3
+sura	54	55	4846	القمر	Al-Qamar	The Moon	Meccan	37	3
+sura	55	78	4901	الرحمن	Ar-Rahmaan	The Beneficent	Medinan	97	3
+sura	56	96	4979	الواقعة	Al-Waaqia	The Inevitable	Meccan	46	3
+sura	57	29	5075	الحديد	Al-Hadid	The Iron	Medinan	94	4
+sura	58	22	5104	المجادلة	Al-Mujaadila	The Pleading Woman	Medinan	105	3
+sura	59	24	5126	الحشر	Al-Hashr	The Exile	Medinan	101	3
+sura	60	13	5150	الممتحنة	Al-Mumtahana	She that is to be examined	Medinan	91	2
+sura	61	14	5163	الصف	As-Saff	The Ranks	Medinan	109	2
+sura	62	11	5177	الجمعة	Al-Jumu'a	Friday	Medinan	110	2
+sura	63	11	5188	المنافقون	Al-Munaafiqoon	The Hypocrites	Medinan	104	2
+sura	64	18	5199	التغابن	At-Taghaabun	Mutual Disillusion	Medinan	108	2
+sura	65	12	5217	الطلاق	At-Talaaq	Divorce	Medinan	99	2
+sura	66	12	5229	التحريم	At-Tahrim	The Prohibition	Medinan	107	2
+sura	67	30	5241	الملك	Al-Mulk	The Sovereignty	Meccan	77	2
+sura	68	52	5271	القلم	Al-Qalam	The Pen	Meccan	2	2
+sura	69	52	5323	الحاقة	Al-Haaqqa	The Reality	Meccan	78	2
+sura	70	44	5375	المعارج	Al-Ma'aarij	The Ascending Stairways	Meccan	79	2
+sura	71	28	5419	نوح	Nooh	Noah	Meccan	71	2
+sura	72	28	5447	الجن	Al-Jinn	The Jinn	Meccan	40	2
+sura	73	20	5475	المزمل	Al-Muzzammil	The Enshrouded One	Meccan	3	2
+sura	74	56	5495	المدثر	Al-Muddaththir	The Cloaked One	Meccan	4	2
+sura	75	40	5551	القيامة	Al-Qiyaama	The Resurrection	Meccan	31	2
+sura	76	31	5591	الانسان	Al-Insaan	Man	Medinan	98	2
+sura	77	50	5622	المرسلات	Al-Mursalaat	The Emissaries	Meccan	33	2
+sura	78	40	5672	النبإ	An-Naba	The Announcement	Meccan	80	2
+sura	79	46	5712	النازعات	An-Naazi'aat	Those who drag forth	Meccan	81	2
+sura	80	42	5758	عبس	Abasa	He frowned	Meccan	24	1
+sura	81	29	5800	التكوير	At-Takwir	The Overthrowing	Meccan	7	1
+sura	82	19	5829	الإنفطار	Al-Infitaar	The Cleaving	Meccan	82	1
+sura	83	36	5848	المطففين	Al-Mutaffifin	Defrauding	Meccan	86	1
+sura	84	25	5884	الإنشقاق	Al-Inshiqaaq	The Splitting Open	Meccan	83	1
+sura	85	22	5909	البروج	Al-Burooj	The Constellations	Meccan	27	1
+sura	86	17	5931	الطارق	At-Taariq	The Morning Star	Meccan	36	1
+sura	87	19	5948	الأعلى	Al-A'laa	The Most High	Meccan	8	1
+sura	88	26	5967	الغاشية	Al-Ghaashiya	The Overwhelming	Meccan	68	1
+sura	89	30	5993	الفجر	Al-Fajr	The Dawn	Meccan	10	1
+sura	90	20	6023	البلد	Al-Balad	The City	Meccan	35	1
+sura	91	15	6043	الشمس	Ash-Shams	The Sun	Meccan	26	1
+sura	92	21	6058	الليل	Al-Lail	The Night	Meccan	9	1
+sura	93	11	6079	الضحى	Ad-Dhuhaa	The Morning Hours	Meccan	11	1
+sura	94	8	6090	الشرح	Ash-Sharh	The Consolation	Meccan	12	1
+sura	95	8	6098	التين	At-Tin	The Fig	Meccan	28	1
+sura	96	19	6106	العلق	Al-Alaq	The Clot	Meccan	1	1
+sura	97	5	6125	القدر	Al-Qadr	The Power, Fate	Meccan	25	1
+sura	98	8	6130	البينة	Al-Bayyina	The Evidence	Medinan	100	1
+sura	99	8	6138	الزلزلة	Az-Zalzala	The Earthquake	Medinan	93	1
+sura	100	11	6146	العاديات	Al-Aadiyaat	The Chargers	Meccan	14	1
+sura	101	11	6157	القارعة	Al-Qaari'a	The Calamity	Meccan	30	1
+sura	102	8	6168	التكاثر	At-Takaathur	Competition	Meccan	16	1
+sura	103	3	6176	العصر	Al-Asr	The Declining Day, Epoch	Meccan	13	1
+sura	104	9	6179	الهمزة	Al-Humaza	The Traducer	Meccan	32	1
+sura	105	5	6188	الفيل	Al-Fil	The Elephant	Meccan	19	1
+sura	106	4	6193	قريش	Quraish	Quraysh	Meccan	29	1
+sura	107	7	6197	الماعون	Al-Maa'un	Almsgiving	Meccan	17	1
+sura	108	3	6204	الكوثر	Al-Kawthar	Abundance	Meccan	15	1
+sura	109	6	6207	الكافرون	Al-Kaafiroon	The Disbelievers	Meccan	18	1
+sura	110	3	6213	النصر	An-Nasr	Divine Support	Medinan	114	1
+sura	111	5	6216	المسد	Al-Masad	The Palm Fibre	Meccan	6	1
+sura	112	4	6221	الإخلاص	Al-Ikhlaas	Sincerity	Meccan	22	1
+sura	113	5	6225	الفلق	Al-Falaq	The Dawn	Meccan	20	1
+sura	114	6	6230	الناس	An-Naas	Mankind	Meccan	21	1
+juz	1	1	1
+juz	2	2	142
+juz	3	2	253
+juz	4	3	93
+juz	5	4	24
+juz	6	4	148
+juz	7	5	82
+juz	8	6	111
+juz	9	7	88
+juz	10	8	41
+juz	11	9	93
+juz	12	11	6
+juz	13	12	53
+juz	14	15	1
+juz	15	17	1
+juz	16	18	75
+juz	17	21	1
+juz	18	23	1
+juz	19	25	21
+juz	20	27	56
+juz	21	29	46
+juz	22	33	31
+juz	23	36	28
+juz	24	39	32
+juz	25	41	47
+juz	26	46	1
+juz	27	51	31
+juz	28	58	1
+juz	29	67	1
+juz	30	78	1
+page	1	1	1
+page	2	2	1
+page	3	2	6
+page	4	2	17
+page	5	2	25
+page	6	2	30
+page	7	2	38
+page	8	2	49
+page	9	2	58
+page	10	2	62
+page	11	2	70
+page	12	2	77
+page	13	2	84
+page	14	2	89
+page	15	2	94
+page	16	2	102
+page	17	2	106
+page	18	2	113
+page	19	2	120
+page	20	2	127
+page	21	2	135
+page	22	2	142
+page	23	2	146
+page	24	2	154
+page	25	2	164
+page	26	2	170
+page	27	2	177
+page	28	2	182
+page	29	2	187
+page	30	2	191
+page	31	2	197
+page	32	2	203
+page	33	2	211
+page	34	2	216
+page	35	2	220
+page	36	2	225
+page	37	2	231
+page	38	2	234
+page	39	2	238
+page	40	2	246
+page	41	2	249
+page	42	2	253
+page	43	2	257
+page	44	2	260
+page	45	2	265
+page	46	2	270
+page	47	2	275
+page	48	2	282
+page	49	2	283
+page	50	3	1
+page	51	3	10
+page	52	3	16
+page	53	3	23
+page	54	3	30
+page	55	3	38
+page	56	3	46
+page	57	3	53
+page	58	3	62
+page	59	3	71
+page	60	3	78
+page	61	3	84
+page	62	3	92
+page	63	3	101
+page	64	3	109
+page	65	3	116
+page	66	3	122
+page	67	3	133
+page	68	3	141
+page	69	3	149
+page	70	3	154
+page	71	3	158
+page	72	3	166
+page	73	3	174
+page	74	3	181
+page	75	3	187
+page	76	3	195
+page	77	4	1
+page	78	4	7
+page	79	4	12
+page	80	4	15
+page	81	4	20
+page	82	4	24
+page	83	4	27
+page	84	4	34
+page	85	4	38
+page	86	4	45
+page	87	4	52
+page	88	4	60
+page	89	4	66
+page	90	4	75
+page	91	4	80
+page	92	4	87
+page	93	4	92
+page	94	4	95
+page	95	4	102
+page	96	4	106
+page	97	4	114
+page	98	4	122
+page	99	4	128
+page	100	4	135
+page	101	4	141
+page	102	4	148
+page	103	4	155
+page	104	4	163
+page	105	4	171
+page	106	4	176
+page	107	5	3
+page	108	5	6
+page	109	5	10
+page	110	5	14
+page	111	5	18
+page	112	5	24
+page	113	5	32
+page	114	5	37
+page	115	5	42
+page	116	5	46
+page	117	5	51
+page	118	5	58
+page	119	5	65
+page	120	5	71
+page	121	5	77
+page	122	5	83
+page	123	5	90
+page	124	5	96
+page	125	5	104
+page	126	5	109
+page	127	5	114
+page	128	6	1
+page	129	6	9
+page	130	6	19
+page	131	6	28
+page	132	6	36
+page	133	6	45
+page	134	6	53
+page	135	6	60
+page	136	6	69
+page	137	6	74
+page	138	6	82
+page	139	6	91
+page	140	6	95
+page	141	6	102
+page	142	6	111
+page	143	6	119
+page	144	6	125
+page	145	6	132
+page	146	6	138
+page	147	6	143
+page	148	6	147
+page	149	6	152
+page	150	6	158
+page	151	7	1
+page	152	7	12
+page	153	7	23
+page	154	7	31
+page	155	7	38
+page	156	7	44
+page	157	7	52
+page	158	7	58
+page	159	7	68
+page	160	7	74
+page	161	7	82
+page	162	7	88
+page	163	7	96
+page	164	7	105
+page	165	7	121
+page	166	7	131
+page	167	7	138
+page	168	7	144
+page	169	7	150
+page	170	7	156
+page	171	7	160
+page	172	7	164
+page	173	7	171
+page	174	7	179
+page	175	7	188
+page	176	7	196
+page	177	8	1
+page	178	8	9
+page	179	8	17
+page	180	8	26
+page	181	8	34
+page	182	8	41
+page	183	8	46
+page	184	8	53
+page	185	8	62
+page	186	8	70
+page	187	9	1
+page	188	9	7
+page	189	9	14
+page	190	9	21
+page	191	9	27
+page	192	9	32
+page	193	9	37
+page	194	9	41
+page	195	9	48
+page	196	9	55
+page	197	9	62
+page	198	9	69
+page	199	9	73
+page	200	9	80
+page	201	9	87
+page	202	9	94
+page	203	9	100
+page	204	9	107
+page	205	9	112
+page	206	9	118
+page	207	9	123
+page	208	10	1
+page	209	10	7
+page	210	10	15
+page	211	10	21
+page	212	10	26
+page	213	10	34
+page	214	10	43
+page	215	10	54
+page	216	10	62
+page	217	10	71
+page	218	10	79
+page	219	10	89
+page	220	10	98
+page	221	10	107
+page	222	11	6
+page	223	11	13
+page	224	11	20
+page	225	11	29
+page	226	11	38
+page	227	11	46
+page	228	11	54
+page	229	11	63
+page	230	11	72
+page	231	11	82
+page	232	11	89
+page	233	11	98
+page	234	11	109
+page	235	11	118
+page	236	12	5
+page	237	12	15
+page	238	12	23
+page	239	12	31
+page	240	12	38
+page	241	12	44
+page	242	12	53
+page	243	12	64
+page	244	12	70
+page	245	12	79
+page	246	12	87
+page	247	12	96
+page	248	12	104
+page	249	13	1
+page	250	13	6
+page	251	13	14
+page	252	13	19
+page	253	13	29
+page	254	13	35
+page	255	13	43
+page	256	14	6
+page	257	14	11
+page	258	14	19
+page	259	14	25
+page	260	14	34
+page	261	14	43
+page	262	15	1
+page	263	15	16
+page	264	15	32
+page	265	15	52
+page	266	15	71
+page	267	15	91
+page	268	16	7
+page	269	16	15
+page	270	16	27
+page	271	16	35
+page	272	16	43
+page	273	16	55
+page	274	16	65
+page	275	16	73
+page	276	16	80
+page	277	16	88
+page	278	16	94
+page	279	16	103
+page	280	16	111
+page	281	16	119
+page	282	17	1
+page	283	17	8
+page	284	17	18
+page	285	17	28
+page	286	17	39
+page	287	17	50
+page	288	17	59
+page	289	17	67
+page	290	17	76
+page	291	17	87
+page	292	17	97
+page	293	17	105
+page	294	18	5
+page	295	18	16
+page	296	18	21
+page	297	18	28
+page	298	18	35
+page	299	18	46
+page	300	18	54
+page	301	18	62
+page	302	18	75
+page	303	18	84
+page	304	18	98
+page	305	19	1
+page	306	19	12
+page	307	19	26
+page	308	19	39
+page	309	19	52
+page	310	19	65
+page	311	19	77
+page	312	19	96
+page	313	20	13
+page	314	20	38
+page	315	20	52
+page	316	20	65
+page	317	20	77
+page	318	20	88
+page	319	20	99
+page	320	20	114
+page	321	20	126
+page	322	21	1
+page	323	21	11
+page	324	21	25
+page	325	21	36
+page	326	21	45
+page	327	21	58
+page	328	21	73
+page	329	21	82
+page	330	21	91
+page	331	21	102
+page	332	22	1
+page	333	22	6
+page	334	22	16
+page	335	22	24
+page	336	22	31
+page	337	22	39
+page	338	22	47
+page	339	22	56
+page	340	22	65
+page	341	22	73
+page	342	23	1
+page	343	23	18
+page	344	23	28
+page	345	23	43
+page	346	23	60
+page	347	23	75
+page	348	23	90
+page	349	23	105
+page	350	24	1
+page	351	24	11
+page	352	24	21
+page	353	24	28
+page	354	24	32
+page	355	24	37
+page	356	24	44
+page	357	24	54
+page	358	24	59
+page	359	24	62
+page	360	25	3
+page	361	25	12
+page	362	25	21
+page	363	25	33
+page	364	25	44
+page	365	25	56
+page	366	25	68
+page	367	26	1
+page	368	26	20
+page	369	26	40
+page	370	26	61
+page	371	26	84
+page	372	26	112
+page	373	26	137
+page	374	26	160
+page	375	26	184
+page	376	26	207
+page	377	27	1
+page	378	27	14
+page	379	27	23
+page	380	27	36
+page	381	27	45
+page	382	27	56
+page	383	27	64
+page	384	27	77
+page	385	27	89
+page	386	28	6
+page	387	28	14
+page	388	28	22
+page	389	28	29
+page	390	28	36
+page	391	28	44
+page	392	28	51
+page	393	28	60
+page	394	28	71
+page	395	28	78
+page	396	28	85
+page	397	29	7
+page	398	29	15
+page	399	29	24
+page	400	29	31
+page	401	29	39
+page	402	29	46
+page	403	29	53
+page	404	29	64
+page	405	30	6
+page	406	30	16
+page	407	30	25
+page	408	30	33
+page	409	30	42
+page	410	30	51
+page	411	31	1
+page	412	31	12
+page	413	31	20
+page	414	31	29
+page	415	32	1
+page	416	32	12
+page	417	32	21
+page	418	33	1
+page	419	33	7
+page	420	33	16
+page	421	33	23
+page	422	33	31
+page	423	33	36
+page	424	33	44
+page	425	33	51
+page	426	33	55
+page	427	33	63
+page	428	34	1
+page	429	34	8
+page	430	34	15
+page	431	34	23
+page	432	34	32
+page	433	34	40
+page	434	34	49
+page	435	35	4
+page	436	35	12
+page	437	35	19
+page	438	35	31
+page	439	35	39
+page	440	35	45
+page	441	36	13
+page	442	36	28
+page	443	36	41
+page	444	36	55
+page	445	36	71
+page	446	37	1
+page	447	37	25
+page	448	37	52
+page	449	37	77
+page	450	37	103
+page	451	37	127
+page	452	37	154
+page	453	38	1
+page	454	38	17
+page	455	38	27
+page	456	38	43
+page	457	38	62
+page	458	38	84
+page	459	39	6
+page	460	39	11
+page	461	39	22
+page	462	39	32
+page	463	39	41
+page	464	39	48
+page	465	39	57
+page	466	39	68
+page	467	39	75
+page	468	40	8
+page	469	40	17
+page	470	40	26
+page	471	40	34
+page	472	40	41
+page	473	40	50
+page	474	40	59
+page	475	40	67
+page	476	40	78
+page	477	41	1
+page	478	41	12
+page	479	41	21
+page	480	41	30
+page	481	41	39
+page	482	41	47
+page	483	42	1
+page	484	42	11
+page	485	42	16
+page	486	42	23
+page	487	42	32
+page	488	42	45
+page	489	42	52
+page	490	43	11
+page	491	43	23
+page	492	43	34
+page	493	43	48
+page	494	43	61
+page	495	43	74
+page	496	44	1
+page	497	44	19
+page	498	44	40
+page	499	45	1
+page	500	45	14
+page	501	45	23
+page	502	45	33
+page	503	46	6
+page	504	46	15
+page	505	46	21
+page	506	46	29
+page	507	47	1
+page	508	47	12
+page	509	47	20
+page	510	47	30
+page	511	48	1
+page	512	48	10
+page	513	48	16
+page	514	48	24
+page	515	48	29
+page	516	49	5
+page	517	49	12
+page	518	50	1
+page	519	50	16
+page	520	50	36
+page	521	51	7
+page	522	51	31
+page	523	51	52
+page	524	52	15
+page	525	52	32
+page	526	53	1
+page	527	53	27
+page	528	53	45
+page	529	54	7
+page	530	54	28
+page	531	54	50
+page	532	55	17
+page	533	55	41
+page	534	55	68
+page	535	56	17
+page	536	56	51
+page	537	56	77
+page	538	57	4
+page	539	57	12
+page	540	57	19
+page	541	57	25
+page	542	58	1
+page	543	58	7
+page	544	58	12
+page	545	58	22
+page	546	59	4
+page	547	59	10
+page	548	59	17
+page	549	60	1
+page	550	60	6
+page	551	60	12
+page	552	61	6
+page	553	62	1
+page	554	62	9
+page	555	63	5
+page	556	64	1
+page	557	64	10
+page	558	65	1
+page	559	65	6
+page	560	66	1
+page	561	66	8
+page	562	67	1
+page	563	67	13
+page	564	67	27
+page	565	68	16
+page	566	68	43
+page	567	69	9
+page	568	69	35
+page	569	70	11
+page	570	70	40
+page	571	71	11
+page	572	72	1
+page	573	72	14
+page	574	73	1
+page	575	73	20
+page	576	74	18
+page	577	74	48
+page	578	75	20
+page	579	76	6
+page	580	76	26
+page	581	77	20
+page	582	78	1
+page	583	78	31
+page	584	79	16
+page	585	80	1
+page	586	81	1
+page	587	82	1
+page	588	83	7
+page	589	83	35
+page	590	85	1
+page	591	86	1
+page	592	87	16
+page	593	89	1
+page	594	89	24
+page	595	91	1
+page	596	92	15
+page	597	95	1
+page	598	97	1
+page	599	98	8
+page	600	100	10
+page	601	103	1
+page	602	106	1
+page	603	109	1
+page	604	112	1
+sajda	1	7	206	recommended
+sajda	2	13	15	recommended
+sajda	3	16	50	recommended
+sajda	4	17	109	recommended
+sajda	5	19	58	recommended
+sajda	6	22	18	recommended
+sajda	7	22	77	recommended
+sajda	8	25	60	recommended
+sajda	9	27	26	recommended
+sajda	10	32	15	obligatory
+sajda	11	38	24	recommended
+sajda	12	41	38	obligatory
+sajda	13	53	62	obligatory
+sajda	14	84	21	recommended
+sajda	15	96	19	obligatory
