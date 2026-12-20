@@ -43,6 +43,17 @@ class MoonServiceTest {
     }
 
     @Test
+    void rejectsInstantsOutsideTheSupportedRangeImmediately() {
+        for (String at : new String[] {"-999999999-01-01T00:00:00Z", "0999-12-31T23:59:59Z",
+                "3000-01-01T00:00:01Z", "+999999999-12-31T23:59:59Z"}) {
+            org.junit.jupiter.api.Assertions.assertThrows(IllegalArgumentException.class,
+                () -> service.at(Instant.parse(at)), at);
+        }
+        assertTrue(service.at(MoonService.MIN).nextNewMoon().isAfter(MoonService.MIN));
+        assertTrue(service.at(MoonService.MAX).previousNewMoon().isBefore(MoonService.MAX));
+    }
+
+    @Test
     void ageAndNextEventsAreOrdered() {
         MoonInfo m = service.at(Instant.parse("2026-09-14T15:30:00Z"));
         assertTrue(m.ageDays() >= 0 && m.ageDays() < 29.6);
