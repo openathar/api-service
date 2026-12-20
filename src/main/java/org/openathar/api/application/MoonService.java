@@ -23,9 +23,18 @@ public class MoonService implements MoonUseCase {
     private static final double JD_UNIX_EPOCH = 2440587.5;
     /** TT − UT in seconds, a good value for the 2020s; the effect on the result is a minute at most. */
     private static final double DELTA_T_SECONDS = 69.0;
+    /**
+     * Supported range. Outside it the series loses accuracy, and for extreme instants the floating-point
+     * lunation search never converges (one request would pin a CPU core).
+     */
+    static final Instant MIN = Instant.parse("1000-01-01T00:00:00Z");
+    static final Instant MAX = Instant.parse("3000-01-01T00:00:00Z");
 
     @Override
     public MoonInfo at(Instant at) {
+        if (at.isBefore(MIN) || at.isAfter(MAX)) {
+            throw new IllegalArgumentException("at out of range: supported are instants from " + MIN + " to " + MAX);
+        }
         double jd = JD_UNIX_EPOCH + at.toEpochMilli() / 86_400_000.0;
         // Lunation number of the new moon at or before 'at'.
         long k = (long) Math.floor((jd - 2451550.09766) / SYNODIC_MONTH);
